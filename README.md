@@ -40,19 +40,6 @@ NumPy
 
 Matplotlib
 
-📂 Project Structure
-Tomato-Disease-Classification/
-│
-├── data/
-│   ├── train/
-│   └── val/
-│
-├── model.py
-├── train.py
-├── predict.py
-├── requirements.txt
-└── README.md
-
 ⚙️ Methodology
 
 Data Preprocessing
