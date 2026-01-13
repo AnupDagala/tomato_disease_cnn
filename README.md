@@ -1,5 +1,4 @@
 🍅 Tomato Leaf Disease Classification Using CNN
-📌 Overview
 
 This project focuses on the automatic classification of tomato leaf diseases using Convolutional Neural Networks (CNNs).
 The system analyzes leaf images and predicts the disease category, helping support early detection and prevention in agriculture.
